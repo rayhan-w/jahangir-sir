@@ -66,3 +66,8 @@ body {
   border: 1px solid #E5E2DA;
   border-radius: 6px;
 }
+
+/* Accessibility: high-contrast mode toggled from the accessibility panel */
+.a11y-hc body {
+  filter: contrast(1.45) brightness(1.03);
+}

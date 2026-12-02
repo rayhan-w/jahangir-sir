@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
 import { siteConfig } from "@/config/site";
 import { INITIAL_FAQS, INITIAL_PARTNERS } from "@/lib/data-store";
+import FunctionalHub from "@/components/public/FunctionalHub";
 
 export default function HomePage() {
   const { locale, formatNum, t } = useLanguage();
@@ -83,11 +84,20 @@ export default function HomePage() {
 
             {/* Right: One Real Classroom Photograph (Radius 8px, NO shadow, NO floating cards) */}
             <div className="md:col-span-5">
-              <img
-                src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1000&auto=format&fit=crop&q=80"
-                alt="Classroom in Bangladesh"
-                className="w-full h-72 sm:h-84 object-cover rounded-lg border border-[#E5E2DA]"
-              />
+              <div className="minimal-box p-5 sm:p-6">
+                <p className="text-lg font-bold text-[#0B2A5B]">গ্রাম, চর, হাওর ও পাহাড়ের শিশুদের জন্য</p>
+                <p className="text-sm sm:text-base text-[#5B6472] mt-2 leading-relaxed">
+                  বাংলাদেশের সুবিধাবঞ্চিত শিশুদের জন্য তৈরি এই প্ল্যাটফর্মে ট্যাবলেটে ডাউনলোড করে
+                  ইন্টারনেট ছাড়াই পাঠ পড়া যায়, কুইজ দেওয়া যায়, আর শিক্ষক প্রতিটি শিশুর
+                  অগ্রগতি দেখতে পারেন।
+                </p>
+                <p className="text-sm sm:text-base text-[#5B6472] mt-2 leading-relaxed">
+                  নিচে নিবন্ধন করে আজই প্রথম পাঠটি শুরু করুন — কুইজে ৬০% পেলেই পরের পাঠ খুলবে।
+                </p>
+                <a href="#register" className="text-base font-semibold text-[#1565D8] hover:underline inline-block mt-3">
+                  নিবন্ধনে যান →
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -135,6 +145,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Functional hub: registration, lessons, quiz, dashboard, accessibility, supervisor */}
+      <FunctionalHub />
 
       {/* 4. কীভাবে কাজ করে (3 plain columns, 3px navy top border, NO circles, NO icons, NO cards) */}
       <section id="how-it-works" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
