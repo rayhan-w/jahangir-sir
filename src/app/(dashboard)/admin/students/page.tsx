@@ -60,7 +60,7 @@ export default function StudentsManagementPage() {
       guardianName: newStudent.guardianName,
       guardianPhone: newStudent.guardianPhone,
       pin: "1234",
-      avatar: "https://images.unsplash.com/photo-1544717302-de2939b7ef71?w=200",
+      avatar: "/images/avatar.svg",
       points: 0,
       streak: 0,
       masteryPercent: 0

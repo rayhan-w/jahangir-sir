@@ -1,43 +1,55 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import { useLanguage } from "@/context/LanguageContext";
 
+/*
+ * Photo policy (project rule): this website shows ONLY real photographs of
+ * Bangladeshi students, taken at our own learning centres. Foreign stock
+ * photos are never used. Until the real centre photographs are added to
+ * the site, this gallery is presented as a plain text album of the scenes
+ * that will appear here — no stock imagery.
+ */
 export default function GalleryPage() {
   const { locale } = useLanguage();
-  const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
-  const photos = [
+  const scenes = [
     {
-      url: "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1000&auto=format&fit=crop&q=80",
-      captionBn: "সৈয়দপুর বস্তি সেন্টারে ট্যাবলেটে কুইজ অনুশীলন",
-      captionEn: "Students practicing mathematics quiz on tablets in Saidpur"
+      captionBn: "সৈয়দপুর বস্তি সেন্টারে ট্যাবলেটে কুইজ অনুশীলন",
+      captionEn: "Students practicing mathematics quiz on tablets in Saidpur",
+      descBn: "শিক্ষার্থীরা ট্যাবলেটে গণিত কুইজ অনুশীলন করে এবং সঙ্গে সঙ্গে ফলাফল দেখতে পায়।",
+      descEn: "Students practise maths quizzes on tablets and see their results instantly.",
     },
     {
-      url: "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=1000&auto=format&fit=crop&q=80",
       captionBn: "ধরলা নদীর চরে ডিজিটাল লার্নিং সেশন",
-      captionEn: "Digital learning session at riverine char in Kurigram"
+      captionEn: "Digital learning session at riverine char in Kurigram",
+      descBn: "নদীর চরের শিশুদের জন্য অফলাইন পাঠ — ইন্টারনেট ছাড়াই পুরো ক্লাস চলে।",
+      descEn: "Offline lessons for children of the river chars — full classes run without internet.",
     },
     {
-      url: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1000&auto=format&fit=crop&q=80",
-      captionBn: "স্বেচ্ছাসেবক শিক্ষকের নিবিড় সহায়তা ও মেন্টরিং",
-      captionEn: "Volunteer teacher providing individual care to young learners"
+      captionBn: "স্বেচ্ছাসেবক শিক্ষকের নিবিড় সহায়তা ও মেন্টরিং",
+      captionEn: "Volunteer teacher providing individual care to young learners",
+      descBn: "প্রতিটি শিশুর অগ্রগতি শিক্ষক ড্যাশবোর্ডে দেখে অনুযায়ী আলাদা সহায়তা দেওয়া হয়।",
+      descEn: "Teachers follow each child's progress on the dashboard and give individual support.",
     },
     {
-      url: "https://images.unsplash.com/photo-1577896851231-70ef18881754?w=1000&auto=format&fit=crop&q=80",
       captionBn: "শ্রেণিকক্ষে উপস্থিতির দৈনিক ও সাপ্তাহিক পুরস্কার",
-      captionEn: "Daily attendance rewards and celebration of badges"
+      captionEn: "Daily attendance rewards and celebration of badges",
+      descBn: "নিয়মিত উপস্থিতি ও ভালো ফলের জন্য শিক্ষার্থীদের ব্যাজ ও পুরস্কার দেওয়া হয়।",
+      descEn: "Regular attendance and good results are celebrated with badges and rewards.",
     },
     {
-      url: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1000&auto=format&fit=crop&q=80",
       captionBn: "শিক্ষার্থীদের হাতে প্রথম ডিজিটাল শিক্ষা সনদ বিতরণ",
-      captionEn: "Distribution of certificate upon completing elementary course"
+      captionEn: "Distribution of certificate upon completing elementary course",
+      descBn: "কোর্স সম্পন্ন করা শিক্ষার্থীদের হাতে সনদ তুলে দেওয়া হয়।",
+      descEn: "Students who complete a course receive their certificates.",
     },
     {
-      url: "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=1000&auto=format&fit=crop&q=80",
-      captionBn: "সৈয়দপুর বাউস্ট সিএসই গবেষণা দলের ফিল্ড ভিজিট",
-      captionEn: "BAUST CSE research team field inspection and monitoring"
-    }
+      captionBn: "সৈয়দপুর বাউস্ট সিএসই গবেষণা দলের ফিল্ড ভিজিট",
+      captionEn: "BAUST CSE research team field inspection and monitoring",
+      descBn: "গবেষণা দল নিয়মিত সেন্টার পরিদর্শন করে কার্যক্রম পর্যবেক্ষণ করে।",
+      descEn: "The research team regularly visits the centres to monitor the programme.",
+    },
   ];
 
   return (
@@ -53,50 +65,28 @@ export default function GalleryPage() {
         </h1>
         <p className="text-base text-[#5B6472]">
           {locale === "bn"
-            ? "সুবিধাবঞ্চিত শিশুদের চোখে আশার ঝিলিক এবং মাঠপর্যায়ে আমাদের কার্যক্রমের বাস্তব চিত্র।"
+            ? "সুবিধাবঞ্চিত শিশুদের চোখে আশার ঝিলিক এবং মাঠপর্যায়ে আমাদের কার্যক্রমের বাস্তব চিত্র।"
             : "Real photographs reflecting the dignity, joy, and curiosity of children in rural Bangladesh."}
+        </p>
+        <p className="text-base text-[#1F2937] border border-[#E5E2DA] rounded-lg bg-[#FAF9F6] p-4">
+          {locale === "bn"
+            ? "আমাদের নীতি: এই ওয়েবসাইটে শুধুমাত্র বাংলাদেশি শিক্ষার্থীদের আসল ছবি ব্যবহার করা হয় — কোনো বিদেশি স্টক ছবি নয়। সেন্টারের আসল ছবিগুলো শীঘ্রই এই পেজে যুক্ত করা হবে; ততদিন পর্যন্ত দৃশ্যগুলোর বর্ণনা নিচে দেওয়া হলো।"
+            : "Our policy: this website uses only real photographs of Bangladeshi students — never foreign stock photos. The real centre photographs will be added to this page soon; until then, the scenes are described below."}
         </p>
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-        {photos.map((item, idx) => (
-          <div
-            key={idx}
-            onClick={() => setSelectedImage(item.url)}
-            className="border border-[#E5E2DA] rounded-lg overflow-hidden bg-white cursor-pointer"
-          >
-            <img
-              src={item.url}
-              alt={item.captionEn}
-              className="w-full h-56 object-cover"
-            />
-            <div className="p-3 text-sm text-[#1F2937]">
+      <div className="border-t border-[#E5E2DA] divide-y divide-[#E5E2DA]">
+        {scenes.map((item, idx) => (
+          <div key={idx} className="py-4 flex flex-col sm:flex-row sm:items-start justify-between gap-2">
+            <span className="text-base sm:text-lg font-bold text-[#0B2A5B] sm:w-1/3">
               {locale === "bn" ? item.captionBn : item.captionEn}
-            </div>
+            </span>
+            <span className="text-sm sm:text-base text-[#5B6472] sm:w-2/3">
+              {locale === "bn" ? item.descBn : item.descEn}
+            </span>
           </div>
         ))}
       </div>
-
-      {selectedImage && (
-        <div
-          className="fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4"
-          onClick={() => setSelectedImage(null)}
-        >
-          <div className="relative max-w-4xl w-full" onClick={(e) => e.stopPropagation()}>
-            <button
-              onClick={() => setSelectedImage(null)}
-              className="absolute -top-9 right-0 text-white text-sm font-bold"
-            >
-              [বন্ধ করুন ✕]
-            </button>
-            <img
-              src={selectedImage}
-              alt="Full view"
-              className="w-full max-h-[85vh] object-contain rounded"
-            />
-          </div>
-        </div>
-      )}
     </div>
   );
 }

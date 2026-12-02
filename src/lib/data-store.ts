@@ -69,7 +69,7 @@ export const INITIAL_CENTRES = [
     studentCount: 120,
     teacherName: "মাহমুদুল হাসান",
     phone: "01711000004",
-    photoUrl: "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800&auto=format&fit=crop&q=80",
+    photoUrl: "/images/centre.svg",
     active: true
   },
   {
@@ -87,7 +87,7 @@ export const INITIAL_CENTRES = [
     studentCount: 95,
     teacherName: "সুমাইয়া আক্তার",
     phone: "01711000005",
-    photoUrl: "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&auto=format&fit=crop&q=80",
+    photoUrl: "/images/centre.svg",
     active: true
   },
   {
@@ -105,7 +105,7 @@ export const INITIAL_CENTRES = [
     studentCount: 80,
     teacherName: "আরিফুল হক",
     phone: "01711000006",
-    photoUrl: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&auto=format&fit=crop&q=80",
+    photoUrl: "/images/centre.svg",
     active: true
   }
 ];
@@ -121,7 +121,7 @@ export const INITIAL_STUDENTS = [
     guardianName: "মো: রফিকুল ইসলাম",
     guardianPhone: "01711223301",
     pin: "1234",
-    avatar: "https://images.unsplash.com/photo-1544717302-de2939b7ef71?w=200&auto=format&fit=crop&q=80",
+    avatar: "/images/avatar.svg",
     points: 240,
     streak: 6,
     masteryPercent: 78
@@ -136,7 +136,7 @@ export const INITIAL_STUDENTS = [
     guardianName: "ফাতেমা বেগম",
     guardianPhone: "01711223302",
     pin: "1234",
-    avatar: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=200&auto=format&fit=crop&q=80",
+    avatar: "/images/avatar.svg",
     points: 310,
     streak: 9,
     masteryPercent: 88
@@ -151,7 +151,7 @@ export const INITIAL_STUDENTS = [
     guardianName: "মো: জাহিদুল আলম",
     guardianPhone: "01711223303",
     pin: "1234",
-    avatar: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=200&auto=format&fit=crop&q=80",
+    avatar: "/images/avatar.svg",
     points: 150,
     streak: 3,
     masteryPercent: 55
@@ -166,7 +166,7 @@ export const INITIAL_STUDENTS = [
     guardianName: "আনোয়ারা খাতুন",
     guardianPhone: "01711223304",
     pin: "1234",
-    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80",
+    avatar: "/images/avatar.svg",
     points: 280,
     streak: 7,
     masteryPercent: 82
@@ -181,7 +181,7 @@ export const INITIAL_STUDENTS = [
     guardianName: "মো: বাবুল মিয়া",
     guardianPhone: "01711223305",
     pin: "1234",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80",
+    avatar: "/images/avatar.svg",
     points: 190,
     streak: 4,
     masteryPercent: 64
@@ -199,7 +199,7 @@ export const INITIAL_STORIES = [
     authorBn: "সুমাইয়া আক্তার (স্বেচ্ছাসেবক শিক্ষক)",
     authorEn: "Sumaiya Akter (Volunteer Teacher)",
     date: "১২ নভেম্বর ২০২৬",
-    photoUrl: "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&auto=format&fit=crop&q=80",
+    photoUrl: "/images/centre.svg",
     featured: true
   },
   {
@@ -212,7 +212,7 @@ export const INITIAL_STORIES = [
     authorBn: "মাহমুদুল হাসান (সেন্টার ইন-চার্জ)",
     authorEn: "Mahmudul Hasan (Centre In-Charge)",
     date: "০৫ নভেম্বর ২০২৬",
-    photoUrl: "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800&auto=format&fit=crop&q=80",
+    photoUrl: "/images/centre.svg",
     featured: false
   }
 ];

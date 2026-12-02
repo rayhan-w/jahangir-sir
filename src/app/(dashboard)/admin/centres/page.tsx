@@ -37,7 +37,7 @@ export default function AdminCentresPage() {
       studentCount: 0,
       teacherName: newC.teacherName,
       phone: "017XXXXXXXX",
-      photoUrl: "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800",
+      photoUrl: "/images/centre.svg",
       active: true
     };
     setCentres([...centres, created]);

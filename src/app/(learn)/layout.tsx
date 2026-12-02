@@ -141,7 +141,7 @@ export default function StudentAppLayout({
             <div className="flex items-center gap-2 pl-2 border-l border-white/15">
               <Link href="/learn/profile" className="flex items-center gap-2">
                 <img
-                  src={loggedInStudent.avatar || "https://images.unsplash.com/photo-1544717302-de2939b7ef71?w=100"}
+                  src={loggedInStudent.avatar || "/images/avatar.svg"}
                   alt={loggedInStudent.nameBn}
                   className="w-8 h-8 rounded-full border border-amber-400 object-cover"
                 />
