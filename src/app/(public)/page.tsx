@@ -84,6 +84,15 @@ export default function HomePage() {
 
             {/* Right: One Real Classroom Photograph (Radius 8px, NO shadow, NO floating cards) */}
             <div className="md:col-span-5">
+              {/* Real photograph: a Bangladeshi teacher teaching in a real classroom (SVG-wrapped photo) */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/photo-teacher.svg"
+                alt={locale === "bn" ? "বাংলাদেশি শিক্ষক শ্রেণিকক্ষে শিক্ষার্থীদের পাঠ দিচ্ছেন" : "A Bangladeshi teacher teaching students in a real classroom"}
+                className="w-full h-auto rounded-lg border border-[#E5E2DA] mb-4"
+                width={700}
+                height={390}
+              />
               <div className="minimal-box p-5 sm:p-6">
                 <p className="text-lg font-bold text-[#0B2A5B]">গ্রাম, চর, হাওর ও পাহাড়ের শিশুদের জন্য</p>
                 <p className="text-sm sm:text-base text-[#5B6472] mt-2 leading-relaxed">
@@ -249,6 +258,36 @@ export default function HomePage() {
               </span>
             </div>
           ))}
+        </div>
+
+        {/* Real photographs from the priority areas: rural Bangladeshi schoolchildren studying */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
+          <figure>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/photo-rural1.svg"
+              alt={locale === "bn" ? "গ্রামের বিদ্যালয়ে পড়াশোনায় ব্যস্ত বাংলাদেশি শিক্ষার্থীরা" : "Bangladeshi students studying at a rural school"}
+              className="w-full h-auto rounded-lg border border-[#E5E2DA]"
+              width={1100}
+              height={733}
+            />
+            <figcaption className="text-sm text-[#5B6472] mt-2">
+              {locale === "bn" ? "গ্রামের বিদ্যালয়ে পড়াশোনায় ব্যস্ত শিক্ষার্থীরা" : "Students studying at a rural school"}
+            </figcaption>
+          </figure>
+          <figure>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/photo-rural2.svg"
+              alt={locale === "bn" ? "টিনের ঘরের বিদ্যালয়ে বাংলাদেশি শিক্ষার্থীদের ক্লাস" : "Bangladeshi students in a tin-shed school classroom"}
+              className="w-full h-auto rounded-lg border border-[#E5E2DA]"
+              width={1000}
+              height={750}
+            />
+            <figcaption className="text-sm text-[#5B6472] mt-2">
+              {locale === "bn" ? "টিনের ঘরের বিদ্যালয়ে শিক্ষার্থীদের ক্লাস" : "A class in a tin-shed school"}
+            </figcaption>
+          </figure>
         </div>
       </section>
 

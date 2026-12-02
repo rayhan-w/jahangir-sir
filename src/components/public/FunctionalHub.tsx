@@ -369,6 +369,31 @@ export default function FunctionalHub() {
             পাঠ পড়ে কুইজ দিন। কুইজে ৬০% বা তার বেশি পেলে পরের পাঠ খুলবে। {!currentStudent && "কুইজ দিতে আগে নিবন্ধন করে শিক্ষার্থী নির্বাচন করুন — প্রথম পাঠটি সবার জন্য খোলা।"}
           </p>
         </div>
+        {/* Real photographs: Bangladeshi classroom and children learning on a tablet (SVG-wrapped photos) */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
+          <figure>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/photo-classroom.svg"
+              alt="হাসিমুখে শ্রেণিকক্ষে বাংলাদেশি শিক্ষার্থীরা"
+              className="w-full h-auto rounded-lg border border-[#E5E2DA]"
+              width={1100}
+              height={572}
+            />
+            <figcaption className="text-sm text-[#5B6472] mt-2">আমাদের শ্রেণিকক্ষের শিক্ষার্থীরা</figcaption>
+          </figure>
+          <figure>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/photo-tablet.svg"
+              alt="ট্যাবলেটে পাঠ শিখছে দুই বাংলাদেশি শিশু — ইন্টারনেট ছাড়াই অফলাইন পাঠ"
+              className="w-full h-auto rounded-lg border border-[#E5E2DA]"
+              width={570}
+              height={380}
+            />
+            <figcaption className="text-sm text-[#5B6472] mt-2">ট্যাবলেটে অফলাইন পাঠ — ইন্টারনেট ছাড়াই শেখা</figcaption>
+          </figure>
+        </div>
         <div className="space-y-4">
           {LESSONS.map((lesson, idx) => {
             const unlocked = isUnlocked(idx);
@@ -522,15 +547,26 @@ export default function FunctionalHub() {
 
       {/* ---------- Supervisor ---------- */}
       <section id="supervisor" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="minimal-box p-5 sm:p-6">
-          <p className="text-xs sm:text-sm font-semibold text-[#1E8E4F]">প্রকল্প নং: ZRF-26-25400D • বাউস্ট, সৈয়দপুর</p>
-          <h2 className="text-2xl sm:text-3xl font-bold text-[#0B2A5B] mt-2">Project Supervisor: Prof. Dr. S. M. Jahangir Alam</h2>
-          <p className="text-base text-[#5B6472] mt-2">
-            Professor, Department of Computer Science and Engineering (CSE), Bangladesh Army University of Science and Technology (BAUST), Saidpur.
-          </p>
-          <p className="text-base text-[#1F2937] mt-3">
-            <strong>Research Members:</strong> A K Z Rasel Rahman • Md. Rayhan Haidar • Arpa Jabeen
-          </p>
+        <div className="minimal-box p-5 sm:p-6 flex flex-col sm:flex-row gap-6">
+          {/* Supervisor portrait (SVG-wrapped photograph) */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/supervisor.svg"
+            alt="Prof. Dr. S. M. Jahangir Alam — Project Supervisor"
+            className="w-40 sm:w-48 h-auto rounded-lg border border-[#E5E2DA] self-start"
+            width={472}
+            height={591}
+          />
+          <div>
+            <p className="text-xs sm:text-sm font-semibold text-[#1E8E4F]">প্রকল্প নং: ZRF-26-25400D • বাউস্ট, সৈয়দপুর</p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#0B2A5B] mt-2">Project Supervisor: Prof. Dr. S. M. Jahangir Alam</h2>
+            <p className="text-base text-[#5B6472] mt-2">
+              Professor, Department of Computer Science and Engineering (CSE), Bangladesh Army University of Science and Technology (BAUST), Saidpur.
+            </p>
+            <p className="text-base text-[#1F2937] mt-3">
+              <strong>Research Members:</strong> A K Z Rasel Rahman • Md. Rayhan Haidar • Arpa Jabeen
+            </p>
+          </div>
         </div>
       </section>
     </div>
